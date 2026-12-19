@@ -23,6 +23,7 @@ print("modulo is", result(a, b))
 
 ## Output
 <img width="657" height="301" alt="image" src="https://github.com/user-attachments/assets/3329ebac-f8a2-4372-9421-512b752de101" />
+
 ## Result
 
 Thus,the Python program that defines a function which accepts two values and returns their modulo using the % operator is created successfully.
